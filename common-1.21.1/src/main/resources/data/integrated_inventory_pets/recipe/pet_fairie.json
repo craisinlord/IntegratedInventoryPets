@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PFP",
+    "GDG",
+    "PAP"
+  ],
+  "key": {
+    "P": { "item": "minecraft:pink_petals" },
+    "F": { "item": "minecraft:feather" },
+    "G": { "item": "minecraft:glow_berries" },
+    "D": { "item": "minecraft:diamond" },
+    "A": { "item": "minecraft:amethyst_shard" }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_fairie"
+  }
+}

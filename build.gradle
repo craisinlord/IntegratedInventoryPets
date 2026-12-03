@@ -1,0 +1,30 @@
+plugins {
+    id 'java-library'
+}
+
+allprojects {
+    apply plugin: 'java-library'
+
+    group = findProperty('maven_group') ?: 'com.craisinlord.integratedinventorypets'
+    version = findProperty('mod_version') ?: '1.0.0'
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.neoforged.net/releases' }
+        maven { url = 'https://maven.parchmentmc.org' }
+        maven { url = 'https://cursemaven.com' }
+        maven { url = 'https://api.modrinth.com/maven' }
+    }
+
+    java {
+        withSourcesJar()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+}
+
+tasks.named('jar') {
+    enabled = false
+}

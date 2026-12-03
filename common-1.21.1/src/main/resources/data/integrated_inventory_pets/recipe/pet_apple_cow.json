@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        { "type": "neoforge:mod_loaded", "modid": "antarchy" },
+        { "type": "neoforge:mod_loaded", "modid": "apple_cows" }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AWA",
+    "LDL",
+    "AGA"
+  ],
+  "key": {
+    "A": { "item": "minecraft:apple" },
+    "W": { "item": "minecraft:wheat" },
+    "L": { "item": "minecraft:leather" },
+    "D": { "item": "minecraft:diamond" },
+    "G": { "item": "minecraft:golden_apple" }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_apple_cow"
+  }
+}

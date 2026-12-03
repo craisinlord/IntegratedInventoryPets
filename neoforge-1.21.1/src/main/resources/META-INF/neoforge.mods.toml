@@ -1,0 +1,52 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${version}"
+displayName="${mod_name}"
+logoFile="logo.png"
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[mixins]]
+config="integrated_inventory_pets.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+
+[[dependencies.${mod_id}]]
+    modId="inventorypets"
+    type="required"
+    versionRange="[2.2.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="anthology"
+    type="required"
+    versionRange="[1.0.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="antarchy"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="apple_cows"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
