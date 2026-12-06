@@ -105,7 +105,11 @@ public abstract class IntegratedPetItem extends Item {
             .orElse(definition.foodTagId().toString());
         tooltip.add(Component.translatable("tooltip.integrated_inventory_pets.food_tag", foods).withStyle(ChatFormatting.GRAY));
         if (!isAvailable()) {
-            tooltip.add(Component.translatable("tooltip.integrated_inventory_pets.disabled").withStyle(ChatFormatting.DARK_RED));
+            tooltip.add(Component.translatable(disabledKey()).withStyle(ChatFormatting.DARK_RED));
         }
+    }
+
+    protected String disabledKey() {
+        return "tooltip.integrated_inventory_pets.disabled";
     }
 }

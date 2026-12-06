@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIA",
+    "SDA",
+    "SIA"
+  ],
+  "key": {
+    "S": {
+      "item": "alexscaves:scarlet_neodymium_ingot"
+    },
+    "A": {
+      "item": "alexscaves:azure_neodymium_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_magnet"
+  }
+}

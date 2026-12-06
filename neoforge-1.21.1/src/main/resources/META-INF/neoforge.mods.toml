@@ -50,3 +50,24 @@ config="integrated_inventory_pets.mixins.json"
     versionRange="*"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="lucky"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="dimdoors"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="alexscaves"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

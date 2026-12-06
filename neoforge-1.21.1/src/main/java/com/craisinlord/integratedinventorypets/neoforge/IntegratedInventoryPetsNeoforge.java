@@ -2,7 +2,11 @@ package com.craisinlord.integratedinventorypets.neoforge;
 
 import com.craisinlord.integratedinventorypets.IntegratedInventoryPets;
 import com.craisinlord.integratedinventorypets.compat.OptionalMods;
+import com.craisinlord.integratedinventorypets.content.pet.IntegratedPetItem;
 import com.craisinlord.integratedinventorypets.neoforge.event.DungeonChestPets;
+import com.craisinlord.integratedinventorypets.neoforge.pet.NewPetEvents;
+import java.util.List;
+import net.neoforged.neoforge.registries.DeferredItem;
 import com.craisinlord.integratedinventorypets.neoforge.event.PetAbilityEvents;
 import com.craisinlord.integratedinventorypets.neoforge.registry.IntegratedInventoryPetsNeoforgeItems;
 import net.minecraft.core.registries.Registries;
@@ -31,6 +35,7 @@ public class IntegratedInventoryPetsNeoforge {
         PetAbilityEvents.register(NeoForge.EVENT_BUS);
         DungeonChestPets.register(NeoForge.EVENT_BUS);
         PetAbilities.register(modBus);
+        NewPetEvents.register(NeoForge.EVENT_BUS);
     }
 
     private static void onBuildCreativeTabs(BuildCreativeModeTabContentsEvent event) {
@@ -41,5 +46,13 @@ public class IntegratedInventoryPetsNeoforge {
             event.accept(IntegratedInventoryPetsNeoforgeItems.PET_APPLE_COW.get());
         }
         event.accept(IntegratedInventoryPetsNeoforgeItems.PET_FAIRIE.get());
+        event.accept(IntegratedInventoryPetsNeoforgeItems.PET_LEAFY.get());
+        for (DeferredItem<? extends IntegratedPetItem> pet : List.of(IntegratedInventoryPetsNeoforgeItems.PET_MAGNET,
+            IntegratedInventoryPetsNeoforgeItems.PET_LUCKY_BLOCK, IntegratedInventoryPetsNeoforgeItems.PET_MONOLITH,
+            IntegratedInventoryPetsNeoforgeItems.PET_DIMENSIONAL_DOOR)) {
+            if (pet.get().isAvailable()) {
+                event.accept(pet.get());
+            }
+        }
     }
 }

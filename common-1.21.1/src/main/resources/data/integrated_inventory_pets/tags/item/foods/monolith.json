@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "dimdoors:mask_shard", "required": false }
+  ]
+}
