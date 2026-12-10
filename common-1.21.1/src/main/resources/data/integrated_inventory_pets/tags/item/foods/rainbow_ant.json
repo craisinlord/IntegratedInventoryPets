@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:rainbow_sugar",
+      "required": false
+    }
+  ]
+}

@@ -31,25 +31,31 @@ public class IntegratedInventoryPetsNeoforge {
         container.registerConfig(ModConfig.Type.COMMON, IntegratedInventoryPetsConfig.SPEC);
         IntegratedInventoryPets.init(ModList.get()::isLoaded);
         IntegratedInventoryPetsNeoforgeItems.ITEMS.register(modBus);
+        if (OptionalMods.hasGigeresque()) {
+            com.craisinlord.integratedinventorypets.neoforge.compat.gigeresque.GigeresqueEntities.register(modBus);
+        }
         modBus.addListener(IntegratedInventoryPetsNeoforge::onBuildCreativeTabs);
         PetAbilityEvents.register(NeoForge.EVENT_BUS);
         DungeonChestPets.register(NeoForge.EVENT_BUS);
         PetAbilities.register(modBus);
         NewPetEvents.register(NeoForge.EVENT_BUS);
+        NewPetEvents.registerMod(modBus);
     }
 
     private static void onBuildCreativeTabs(BuildCreativeModeTabContentsEvent event) {
         if (!event.getTabKey().equals(INVENTORY_PETS_TAB)) {
             return;
         }
-        if (OptionalMods.isAppleCowPetAvailable()) {
-            event.accept(IntegratedInventoryPetsNeoforgeItems.PET_APPLE_COW.get());
-        }
-        event.accept(IntegratedInventoryPetsNeoforgeItems.PET_FAIRIE.get());
-        event.accept(IntegratedInventoryPetsNeoforgeItems.PET_LEAFY.get());
-        for (DeferredItem<? extends IntegratedPetItem> pet : List.of(IntegratedInventoryPetsNeoforgeItems.PET_MAGNET,
-            IntegratedInventoryPetsNeoforgeItems.PET_LUCKY_BLOCK, IntegratedInventoryPetsNeoforgeItems.PET_MONOLITH,
-            IntegratedInventoryPetsNeoforgeItems.PET_DIMENSIONAL_DOOR)) {
+        for (DeferredItem<? extends IntegratedPetItem> pet : List.of(
+            IntegratedInventoryPetsNeoforgeItems.PET_FAIRIE, IntegratedInventoryPetsNeoforgeItems.PET_LEAFY, IntegratedInventoryPetsNeoforgeItems.PET_APPLE_COW,
+            IntegratedInventoryPetsNeoforgeItems.PET_RAINBOW_ANT, IntegratedInventoryPetsNeoforgeItems.PET_NIGHTMARE,
+            IntegratedInventoryPetsNeoforgeItems.PET_EASTER_BUNNY, IntegratedInventoryPetsNeoforgeItems.PET_MAGNET,
+            IntegratedInventoryPetsNeoforgeItems.PET_TREMORSAURUS, IntegratedInventoryPetsNeoforgeItems.PET_TREMORZILLA, IntegratedInventoryPetsNeoforgeItems.PET_LUXTRUCTOSAURUS,
+            IntegratedInventoryPetsNeoforgeItems.PET_DEEP_ONE, IntegratedInventoryPetsNeoforgeItems.PET_MUSSEL, IntegratedInventoryPetsNeoforgeItems.PET_RAYCAT,
+            IntegratedInventoryPetsNeoforgeItems.PET_DARKNESS, IntegratedInventoryPetsNeoforgeItems.PET_VESPER, IntegratedInventoryPetsNeoforgeItems.PET_CARAMEL_CUBE,
+            IntegratedInventoryPetsNeoforgeItems.PET_MONOLITH, IntegratedInventoryPetsNeoforgeItems.PET_DIMENSIONAL_DOOR, IntegratedInventoryPetsNeoforgeItems.PET_LUCKY_BLOCK,
+            IntegratedInventoryPetsNeoforgeItems.PET_ALIEN, IntegratedInventoryPetsNeoforgeItems.PET_WAYSTONE, IntegratedInventoryPetsNeoforgeItems.PET_TORNADO,
+            IntegratedInventoryPetsNeoforgeItems.PET_GREG)) {
             if (pet.get().isAvailable()) {
                 event.accept(pet.get());
             }

@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.craisinlord.integratedinventorypets.neoforge.mixin.weather2",
+  "plugin": "com.craisinlord.integratedinventorypets.neoforge.mixinplugin.Weather2MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StormMovementMixin",
+    "TornadoGrabMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

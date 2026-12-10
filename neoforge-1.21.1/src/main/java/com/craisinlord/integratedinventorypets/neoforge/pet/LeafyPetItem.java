@@ -15,7 +15,7 @@ public class LeafyPetItem extends SkillPetItem {
     private static final String GUARD = "leafy_guard";
     private static final int STORM_COOLDOWN = 60;
     private static final int FAQ_COOLDOWN = 600;
-    private static final int GUARD_INTERVAL = 10;
+    private static final int GUARD_INTERVAL = 15;
     private static final int FAQ_ENTRIES = 17;
     private static final double FAQ_HEARD = 32.0;
 

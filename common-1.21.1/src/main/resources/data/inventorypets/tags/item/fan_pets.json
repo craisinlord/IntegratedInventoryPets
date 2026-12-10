@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "integrated_inventory_pets:pet_apple_cow",
+    "integrated_inventory_pets:pet_raycat",
+    "integrated_inventory_pets:pet_caramel_cube"
+  ]
+}

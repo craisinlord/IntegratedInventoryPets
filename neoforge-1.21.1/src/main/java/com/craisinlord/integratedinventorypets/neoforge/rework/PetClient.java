@@ -81,7 +81,18 @@ public final class PetClient {
         bus.addListener(EventPriority.LOWEST, true, ViewportEvent.RenderFog.class, PetClient::onFog);
         bus.addListener(RenderBlockScreenEffectEvent.class, PetClient::onScreenEffect);
         bus.addListener(EventPriority.LOW, ItemTooltipEvent.class, PetClient::onTooltip);
-        bus.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> PetVisualPayload.forgetAll());
+        bus.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {
+            PetVisualPayload.forgetAll();
+            com.craisinlord.integratedinventorypets.neoforge.pet.SonarPayload.forgetAll();
+            com.craisinlord.integratedinventorypets.neoforge.pet.TremorzillaBeamPayload.forgetAll();
+        });
+        if (com.craisinlord.integratedinventorypets.compat.OptionalMods.hasGigeresque()) {
+            com.craisinlord.integratedinventorypets.neoforge.compat.gigeresque.GigeresqueClient.register(modBus);
+        }
+        if (com.craisinlord.integratedinventorypets.compat.OptionalMods.hasAlexsCaves()) {
+            bus.addListener(net.neoforged.neoforge.client.event.RenderLevelStageEvent.class, TremorzillaBeamRenderer::onRenderLevel);
+            bus.addListener(net.neoforged.neoforge.client.event.ClientTickEvent.Post.class, TremorzillaBeamRenderer::onClientTick);
+        }
     }
 
     private static void onAddLayers(EntityRenderersEvent.AddLayers event) {

@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "integrated_inventory_pets:pet_apple_cow",
+    "integrated_inventory_pets:pet_fairie",
+    "integrated_inventory_pets:pet_leafy",
+    "integrated_inventory_pets:pet_magnet",
+    "integrated_inventory_pets:pet_lucky_block",
+    "integrated_inventory_pets:pet_monolith",
+    "integrated_inventory_pets:pet_dimensional_door",
+    "integrated_inventory_pets:pet_tremorsaurus",
+    "integrated_inventory_pets:pet_deep_one",
+    "integrated_inventory_pets:pet_mussel",
+    "integrated_inventory_pets:pet_darkness",
+    "integrated_inventory_pets:pet_vesper",
+    "integrated_inventory_pets:pet_rainbow_ant",
+    "integrated_inventory_pets:pet_raycat",
+    "integrated_inventory_pets:pet_caramel_cube",
+    "integrated_inventory_pets:pet_tremorzilla",
+    "integrated_inventory_pets:pet_nightmare",
+    "integrated_inventory_pets:pet_luxtructosaurus",
+    "integrated_inventory_pets:pet_alien",
+    "integrated_inventory_pets:pet_easter_bunny",
+    "integrated_inventory_pets:pet_waystone",
+    "integrated_inventory_pets:pet_tornado",
+    "integrated_inventory_pets:pet_greg"
+  ]
+}

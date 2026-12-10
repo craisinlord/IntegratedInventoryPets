@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HBH",
+    "BEB",
+    "HDH"
+  ],
+  "key": {
+    "H": {
+      "item": "alexscaves:tough_hide"
+    },
+    "B": {
+      "item": "alexscaves:heavy_bone"
+    },
+    "E": {
+      "item": "alexscaves:tremorsaurus_egg"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_tremorsaurus"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "lucky:lucky_block",
+  "activations": [
+    "break_creative",
+    "break_survival",
+    "power"
+  ]
+}

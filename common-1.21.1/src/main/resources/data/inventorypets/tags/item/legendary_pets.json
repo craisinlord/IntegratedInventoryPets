@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "integrated_inventory_pets:pet_leafy"
+    "integrated_inventory_pets:pet_leafy",
+    "integrated_inventory_pets:pet_tremorzilla",
+    "integrated_inventory_pets:pet_greg"
   ]
 }

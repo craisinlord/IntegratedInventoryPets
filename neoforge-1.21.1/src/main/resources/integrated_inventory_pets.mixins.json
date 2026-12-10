@@ -6,11 +6,13 @@
   "mixins": [
     "BlazeStrengthMixin",
     "GroundPetBuffsMixin",
+    "MetaPetPoolMixin",
     "SlimeSaveMixin",
     "WolfSummonMixin"
   ],
   "client": [
-    "WolfModelAccessor"
+    "WolfModelAccessor",
+    "SonarGlowMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -13,6 +13,9 @@ description='''${mod_description}'''
 [[mixins]]
 config="integrated_inventory_pets.mixins.json"
 
+[[mixins]]
+config="integrated_inventory_pets.weather2.mixins.json"
+
 [[dependencies.${mod_id}]]
     modId="minecraft"
     type="required"
@@ -67,6 +70,34 @@ config="integrated_inventory_pets.mixins.json"
 
 [[dependencies.${mod_id}]]
     modId="alexscaves"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="infinity"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="gigeresque"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="waystones"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="weather2"
     type="optional"
     versionRange="*"
     ordering="AFTER"

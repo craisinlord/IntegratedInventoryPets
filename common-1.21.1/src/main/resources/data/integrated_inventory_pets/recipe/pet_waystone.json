@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "waystones"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AWA",
+    "ASA",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "item": "waystones:warp_dust"
+    },
+    "W": {
+      "item": "waystones:waystone"
+    },
+    "S": {
+      "item": "waystones:warp_stone"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_waystone"
+  }
+}

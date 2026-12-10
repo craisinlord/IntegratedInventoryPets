@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "integrated_inventory_pets:pet_magnet",
+    "integrated_inventory_pets:pet_waystone",
+    "integrated_inventory_pets:pet_dimensional_door",
+    "integrated_inventory_pets:pet_monolith",
+    "integrated_inventory_pets:pet_lucky_block",
+    "integrated_inventory_pets:pet_darkness",
+    "integrated_inventory_pets:pet_tornado"
+  ]
+}

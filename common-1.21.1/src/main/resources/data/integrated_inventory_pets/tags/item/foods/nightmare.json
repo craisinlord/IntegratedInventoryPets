@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:bed_bug_egg",
+      "required": false
+    }
+  ]
+}

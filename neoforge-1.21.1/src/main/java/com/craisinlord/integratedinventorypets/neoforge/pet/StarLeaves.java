@@ -45,7 +45,7 @@ public final class StarLeaves {
     private static final double STORM_RANGE = 32.0;
     private static final double LEAF_SPEED = 1.8;
     private static final int LEAF_LIFE = 40;
-    private static final float LEAF_DAMAGE = 10.0F;
+    private static final float LEAF_DAMAGE = 7.5F;
     private static final int SLOW_TICKS = 60;
     private static final int MAX_SLOW = 3;
 
@@ -57,8 +57,8 @@ public final class StarLeaves {
     private static final double BOMB_HEIGHT = 14.0;
     private static final double BOMB_SPEED = 2.0;
     private static final int BOMB_LIFE = 50;
-    private static final float BOMB_DAMAGE = 60.0F;
-    private static final float BURST_DAMAGE = 20.0F;
+    private static final float BOMB_DAMAGE = 45.0F;
+    private static final float BURST_DAMAGE = 15.0F;
     private static final double BURST_RADIUS = 4.0;
     private static final float STORM_HEALTH_SHARE = 0.0075F;
     private static final float STORM_BOSS_HEALTH_SHARE = 0.003F;

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SLS",
+    "SES",
+    " D "
+  ],
+  "key": {
+    "S": {
+      "item": "antarchy:nightmare_scale"
+    },
+    "L": {
+      "item": "antarchy:lucid_eye"
+    },
+    "E": {
+      "item": "antarchy:bed_bug_egg"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_nightmare"
+  }
+}

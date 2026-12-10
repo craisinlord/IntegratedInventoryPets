@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "weather2"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "TDT",
+    " I "
+  ],
+  "key": {
+    "S": {
+      "item": "weather2:tornado_siren"
+    },
+    "A": {
+      "item": "weather2:anemometer"
+    },
+    "T": {
+      "item": "weather2:tornado_sensor"
+    },
+    "D": {
+      "item": "weather2:weather_deflector"
+    },
+    "I": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "integrated_inventory_pets:pet_tornado"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "integrated_inventory_pets:item/pet_leafy",
+  "textures": {
+    "layer0": "integrated_inventory_pets:item/greg"
+  }
+}

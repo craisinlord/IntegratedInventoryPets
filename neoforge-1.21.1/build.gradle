@@ -9,19 +9,6 @@ base {
     archivesName = "${mod_id}-neoforge-1.21.1"
 }
 
-neoForge {
-    version = neoforge_version_1_21_1
-    mods {
-        create(mod_id) {
-            sourceSet sourceSets.main
-        }
-    }
-    runs {
-        client { client() }
-        server { server() }
-    }
-}
-
 java {
     toolchain { languageVersion = JavaLanguageVersion.of(21) }
     withSourcesJar()
@@ -62,11 +49,37 @@ sourceSets {
             srcDir project(':common-1.21.1').sourceSets.main.resources.srcDirs
         }
     }
+    dev {
+        compileClasspath += main.compileClasspath + main.output
+        runtimeClasspath += main.runtimeClasspath + main.output
+    }
 }
+
+neoForge {
+    version = neoforge_version_1_21_1
+    mods {
+        create(mod_id) {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.dev
+        }
+    }
+    runs {
+        client {
+            client()
+            sourceSet = sourceSets.dev
+        }
+        server { server() }
+    }
+}
+
+neoForge.addModdingDependenciesTo(sourceSets.dev)
 
 configurations {
     localRuntime
     runtimeClasspath.extendsFrom localRuntime
+    devRuntimeClasspath.extendsFrom localRuntime
+    devImplementation.extendsFrom implementation
+    devCompileOnly.extendsFrom compileOnly
 }
 
 dependencies {
